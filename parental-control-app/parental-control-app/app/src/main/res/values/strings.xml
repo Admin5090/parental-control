@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">کنترل والدین</string>
+    <string name="accessibility_desc">برای قفل برنامه‌ها، این دسترسی لازم است تا باز شدن برنامه‌ها تشخیص داده شود.</string>
+</resources>
